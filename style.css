@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.inst{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    height: 100px;
+    justify-content: space-around;
+}
+.writer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    background-color: aquamarine;
+    height: 200px;
+    margin-bottom: 150px;
+}
+body{
+    background-color: beige;
+}
+img {
+    mix-blend-mode: multiply;
+}
+
+.inst img.active { 
+    transform: scale(1.2);
+    transition: transform 0.2s;
+}
